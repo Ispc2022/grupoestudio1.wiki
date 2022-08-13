@@ -1,1 +1,1 @@
-Describir cómo fue la comunicación entre los integrantes del equipo, si funcionó y qué acciones tomarán como acción para los próximos sprints. 
+- Describir cómo fue la comunicación entre los integrantes del equipo, si funcionó y qué acciones tomarán como acción para los próximos sprints.
